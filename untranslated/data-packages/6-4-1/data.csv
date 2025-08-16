@@ -1,0 +1,91 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,ACTIVITY,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2001,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,None,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.3
+2002,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,None,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.32
+2003,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,None,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.33
+2004,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,None,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.36
+2005,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,None,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.38
+2006,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,None,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.41
+2007,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,None,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.44
+2008,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,None,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.46
+2009,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,None,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.5
+2010,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,None,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.53
+2011,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,None,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.57
+2012,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,None,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.6
+2013,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,None,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.59
+2014,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,None,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.68
+2015,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,None,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.84
+2016,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,None,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.98
+2017,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,None,USD_PER_M3,2025-03-21T00:00:00,2018-2022,1.08
+2018,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,None,USD_PER_M3,2025-03-21T00:00:00,2018-2022,1.11
+2019,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,None,USD_PER_M3,2025-03-21T00:00:00,2018-2022,1.15
+2020,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,None,USD_PER_M3,2025-03-21T00:00:00,2018-2022,1.12
+2021,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,None,USD_PER_M3,2025-03-21T00:00:00,2018-2022,1.16
+2022,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,None,USD_PER_M3,2025-03-21T00:00:00,2018-2022,1.18
+2000,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_A01_A0210_A0322,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.06
+2001,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_A01_A0210_A0322,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.06
+2002,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_A01_A0210_A0322,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.06
+2003,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_A01_A0210_A0322,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.06
+2004,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_A01_A0210_A0322,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.06
+2005,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_A01_A0210_A0322,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.06
+2006,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_A01_A0210_A0322,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.07
+2007,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_A01_A0210_A0322,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.07
+2008,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_A01_A0210_A0322,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.08
+2009,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_A01_A0210_A0322,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.08
+2010,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_A01_A0210_A0322,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.09
+2011,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_A01_A0210_A0322,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.09
+2012,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_A01_A0210_A0322,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.1
+2013,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_A01_A0210_A0322,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.1
+2014,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_A01_A0210_A0322,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.11
+2015,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_A01_A0210_A0322,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.14
+2016,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_A01_A0210_A0322,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.16
+2017,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_A01_A0210_A0322,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.18
+2018,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_A01_A0210_A0322,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.18
+2019,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_A01_A0210_A0322,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.19
+2020,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_A01_A0210_A0322,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.19
+2021,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_A01_A0210_A0322,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.19
+2022,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_A01_A0210_A0322,USD_PER_M3,2025-03-21T00:00:00,2018-2022,0.2
+2001,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_BTFXE,USD_PER_M3,2025-03-21T00:00:00,2018-2022,216.8
+2002,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_BTFXE,USD_PER_M3,2025-03-21T00:00:00,2018-2022,115.46
+2003,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_BTFXE,USD_PER_M3,2025-03-21T00:00:00,2018-2022,82.67
+2004,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_BTFXE,USD_PER_M3,2025-03-21T00:00:00,2018-2022,89.09
+2005,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_BTFXE,USD_PER_M3,2025-03-21T00:00:00,2018-2022,94.67
+2006,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_BTFXE,USD_PER_M3,2025-03-21T00:00:00,2018-2022,101.06
+2007,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_BTFXE,USD_PER_M3,2025-03-21T00:00:00,2018-2022,108.18
+2008,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_BTFXE,USD_PER_M3,2025-03-21T00:00:00,2018-2022,115.34
+2009,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_BTFXE,USD_PER_M3,2025-03-21T00:00:00,2018-2022,123.3
+2010,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_BTFXE,USD_PER_M3,2025-03-21T00:00:00,2018-2022,131.75
+2011,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_BTFXE,USD_PER_M3,2025-03-21T00:00:00,2018-2022,140.69
+2012,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_BTFXE,USD_PER_M3,2025-03-21T00:00:00,2018-2022,150.3
+2013,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_BTFXE,USD_PER_M3,2025-03-21T00:00:00,2018-2022,146.65
+2014,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_BTFXE,USD_PER_M3,2025-03-21T00:00:00,2018-2022,169.55
+2015,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_BTFXE,USD_PER_M3,2025-03-21T00:00:00,2018-2022,209.25
+2016,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_BTFXE,USD_PER_M3,2025-03-21T00:00:00,2018-2022,245.32
+2017,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_BTFXE,USD_PER_M3,2025-03-21T00:00:00,2018-2022,267.54
+2018,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_BTFXE,USD_PER_M3,2025-03-21T00:00:00,2018-2022,275.88
+2019,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_BTFXE,USD_PER_M3,2025-03-21T00:00:00,2018-2022,286.05
+2020,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_BTFXE,USD_PER_M3,2025-03-21T00:00:00,2018-2022,278.5
+2021,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_BTFXE,USD_PER_M3,2025-03-21T00:00:00,2018-2022,287.82
+2022,A,0,NaN = A figure was not provided,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_BTFXE,USD_PER_M3,2025-03-21T00:00:00,2018-2022,294.85
+2000,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_GTT,USD_PER_M3,2025-03-21T00:00:00,2018-2022,61.93
+2001,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_GTT,USD_PER_M3,2025-03-21T00:00:00,2018-2022,56.34
+2002,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_GTT,USD_PER_M3,2025-03-21T00:00:00,2018-2022,52.51
+2003,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_GTT,USD_PER_M3,2025-03-21T00:00:00,2018-2022,50.23
+2004,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_GTT,USD_PER_M3,2025-03-21T00:00:00,2018-2022,53.71
+2005,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_GTT,USD_PER_M3,2025-03-21T00:00:00,2018-2022,57.41
+2006,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_GTT,USD_PER_M3,2025-03-21T00:00:00,2018-2022,60.95
+2007,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_GTT,USD_PER_M3,2025-03-21T00:00:00,2018-2022,65.38
+2008,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_GTT,USD_PER_M3,2025-03-21T00:00:00,2018-2022,69.76
+2009,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_GTT,USD_PER_M3,2025-03-21T00:00:00,2018-2022,74.48
+2010,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_GTT,USD_PER_M3,2025-03-21T00:00:00,2018-2022,79.63
+2011,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_GTT,USD_PER_M3,2025-03-21T00:00:00,2018-2022,85.03
+2012,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_GTT,USD_PER_M3,2025-03-21T00:00:00,2018-2022,90.83
+2013,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_GTT,USD_PER_M3,2025-03-21T00:00:00,2018-2022,88.34
+2014,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_GTT,USD_PER_M3,2025-03-21T00:00:00,2018-2022,102.4
+2015,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_GTT,USD_PER_M3,2025-03-21T00:00:00,2018-2022,126.66
+2016,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_GTT,USD_PER_M3,2025-03-21T00:00:00,2018-2022,147.67
+2017,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_GTT,USD_PER_M3,2025-03-21T00:00:00,2018-2022,161.76
+2018,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_GTT,USD_PER_M3,2025-03-21T00:00:00,2018-2022,166.65
+2019,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_GTT,USD_PER_M3,2025-03-21T00:00:00,2018-2022,172.65
+2020,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_GTT,USD_PER_M3,2025-03-21T00:00:00,2018-2022,168.24
+2021,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_GTT,USD_PER_M3,2025-03-21T00:00:00,2018-2022,173.81
+2022,A,0,,Food and Agriculture Organisation of United Nations (FAO),ER_H2O_WUEYST,706,ISIC4_GTT,USD_PER_M3,2025-03-21T00:00:00,2018-2022,178.04

@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2016,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Somalia High Frequency Survey-2017- World Bank SSAPOV serie,SH_XPD_EARN10,706,PT,2024-12-03T00:00:00,2017,0.55
+2017,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Somalia High Frequency Survey-2017- World Bank SSAPOV serie,SH_XPD_EARN10,706,PT,2024-12-03T00:00:00,2017,0.13
+2016,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Somalia High Frequency Survey-2017- World Bank SSAPOV serie,SH_XPD_EARN25,706,PT,2024-12-03T00:00:00,2017,0.0
+2017,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Somalia High Frequency Survey-2017- World Bank SSAPOV serie,SH_XPD_EARN25,706,PT,2024-12-03T00:00:00,2017,0.0

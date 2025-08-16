@@ -1,0 +1,2 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2020,A,0,"The denominator of this value refers to girls and women who have heard of FGM, rather than all girls and women. Given the widespread existence of the practice in Somalia, the impact of this deviation from the standard indicator definition is negligible. Due to security issues, some parts of the country were not sampled.",SHDS 2020,SH_STA_FGMS,706,F,Y15T49,PT,2025-03-24T00:00:00,2020,99.2

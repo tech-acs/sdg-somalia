@@ -1,0 +1,4 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2022,A,0,Observation value represents the number of countries with national statistical legislation that complies with the Fundamental Principles of Official Statistics,PARIS21 SDG Survey,SG_STT_FPOS,706,NUMBER,2025-03-13T00:00:00,2024,1.0
+2023,A,0,Observation value represents the number of countries with national statistical legislation that complies with the Fundamental Principles of Official Statistics,PARIS21 SDG Survey,SG_STT_FPOS,706,NUMBER,2025-03-13T00:00:00,2024,1.0
+2024,A,0,Observation value represents the number of countries with national statistical legislation that complies with the Fundamental Principles of Official Statistics,PARIS21 SDG Survey,SG_STT_FPOS,706,NUMBER,2025-03-13T00:00:00,2024,1.0

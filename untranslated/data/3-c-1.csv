@@ -1,0 +1,9 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,OCCUPATION,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2006,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,706,None,ISCO08_221,PER_10000_POP,2025-05-01T00:00:00,2014,0.27
+2014,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,706,None,ISCO08_221,PER_10000_POP,2025-05-01T00:00:00,2014,0.48
+2006,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,706,None,ISCO08_222_322,PER_10000_POP,2025-05-01T00:00:00,2014,0.88
+2014,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,706,None,ISCO08_222_322,PER_10000_POP,2025-05-01T00:00:00,2014,2.61
+2014,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,706,None,ISCO08_2261,PER_10000_POP,2025-05-01T00:00:00,2014,0.0
+2014,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,706,None,ISCO08_2262,PER_10000_POP,2025-05-01T00:00:00,2014,0.02
+2014,A,0,"National health Workforce Accounts, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_HWRKDIS,706,F,ISCO08_221,PT,2025-01-17T00:00:00,2014,21.5
+2014,A,0,"National health Workforce Accounts, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_HWRKDIS,706,M,ISCO08_221,PT,2025-01-17T00:00:00,2014,78.5
